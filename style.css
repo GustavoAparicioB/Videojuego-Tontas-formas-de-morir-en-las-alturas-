@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e6f2ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.screen {
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+  border: none;
+  background-color: #0077cc;
+  color: white;
+  border-radius: 8px;
+}
+
+canvas {
+  background-color: #fff;
+  border: 2px solid #000;
+  margin-top: 20px;
+}
+#start-screen {
+  background-image: url('paracaidas.png');
+  background-size: cover;
+  background-position: center;
+  color: rgb(245, 0, 0);
+  text-shadow: 2px 2px 4px black;
+  border-radius: 20px;
+  min-height: 600px;
+}
+
+

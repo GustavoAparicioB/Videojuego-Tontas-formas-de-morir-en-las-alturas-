@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tontas formas de morir en las alturas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <div id="start-screen" class="screen">
+      <h1>Tontas formas de morir en las alturas</h1>
+      <button id="start-button">Comenzar aventura</button>
+    </div>
+
+    <div id="game-screen" class="screen hidden">
+      <canvas id="game-canvas" width="800" height="400"></canvas>
+      <p id="game-instructions"></p>
+    </div>
+
+    <div id="death-screen" class="screen hidden">
+      <h2>💀 ¡Has muerto de una forma tonta en las alturas!</h2>
+      <button onclick="restartGame()">Volver al menú</button>
+    </div>
+
+    <div id="win-screen" class="screen hidden">
+      <h2>🎉 ¡Sobreviviste los 3 retos!</h2>
+      <button onclick="restartGame()">Volver al menú</button>
+    </div>
+  </div>
+
+  <!-- Scripts principales -->
+  <script src="niveles/nivel1.js"></script>
+  <script src="niveles/nivel2.js"></script>
+  <script src="niveles/nivel3.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
